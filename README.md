@@ -1,4 +1,4 @@
-![My stats](https://github-readme-stats.vercel.app/api?username=lucaci32u4&show_icons=true&theme=vue&include_all_commits=true&count_private=true)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=lucaci32u4&hide_rank=true&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented&show_icons=true&include_all_commits=true&theme=github_dark_dimmed)](https://github-stats-extended.vercel.app/api?username=lucaci32u4&hide_rank=true&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented&show_icons=true&include_all_commits=true&theme=github_dark_dimmed)
 
 <!--
 **lucaci32u4/lucaci32u4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
